@@ -2,13 +2,12 @@
 Financial dashboard from a dummy shop where I used false data and practiced some of data visualization skills.
 # Sales & Profitability Dashboard – Power BI
 
-![Dashboard preview](power bi sahsb.png)
+![Dashboard preview]([power bi sahsb.png](https://github.com/JuanMosa/Mock-finance-data-power-bi/blob/cd83a00623686c5602646e3a831d01f76b4a72c0/power%20bi%20sahsb.png))
 
 ## View the Dashboard
 
 [Open the report in Power BI](https://app.powerbi.com/groups/me/reports/3c7f231e-2138-458b-8d2c-1f6f884ae7a7/9d7f54cb876c606d8587?experience=power-bi)
 
-> If the link asks you to sign in, download the `.pbix` file from this repository and open it with [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free).
 
 ---
 

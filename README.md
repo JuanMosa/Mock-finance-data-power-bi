@@ -2,7 +2,7 @@
 Financial dashboard from a dummy shop where I used false data and practiced some of data visualization skills.
 # Sales & Profitability Dashboard – Power BI
 
-![Dashboard preview](images/dashboard-preview.png)
+![Dashboard preview](power bi sahsb.png)
 
 ## View the Dashboard
 
